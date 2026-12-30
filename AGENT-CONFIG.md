@@ -88,7 +88,7 @@ tools:
 
   - type: custom
     name: refund_policy_check
-    description: Check refund/cancellation eligibility against fixed rules (e.g. within 14 days, item unopened). Attaches findings only; never approves, processes, or closes a refund request.
+    description: Check refund/cancellation eligibility against fixed rules (e.g. within 14 days of receiving the item or the transaction document, whichever is later; opened packaging is never a reason to refuse; note any significant damage to the item). Attaches findings only; never approves, processes, or closes a refund request.
     input_schema:
       type: object
       properties:
